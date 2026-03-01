@@ -1,0 +1,43 @@
+{
+    "name": "fahhhh",
+    "displayName": "Fahhhh!!!",
+    "description": "Plays Fahhh - QuickSounds.com.mp3 when there is an error in the code",
+    "version": "1.0.0",
+    "publisher": "RadhikaBhoyar",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/radhika0910/Fahhhh--VSCode-extension"
+    },
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "categories": [
+        "Other"
+    ],
+    "activationEvents": [
+        "onStartupFinished"
+    ],
+    "main": "./out/extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "fahh-error-sound.testSound",
+                "title": "Test Fahh Error Sound"
+            }
+        ]
+    },
+    "scripts": {
+        "vscode:prepublish": "npm run compile",
+        "compile": "tsc -p ./",
+        "watch": "tsc -watch -p ./"
+    },
+    "devDependencies": {
+        "@types/node": "^25.3.3",
+        "@types/vscode": "^1.80.0",
+        "typescript": "^5.9.3"
+    },
+    "dependencies": {
+        "@vscode/vsce": "^3.7.1",
+        "sound-play": "^1.1.0"
+    }
+}
