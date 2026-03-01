@@ -31,7 +31,7 @@ export function activate(context: vscode.ExtensionContext) {
 
     context.subscriptions.push(disposable);
 
-    const testCommand = vscode.commands.registerCommand('fahh-error-sound.testSound', () => {
+    const testCommand = vscode.commands.registerCommand('fahhhhify.testSound', () => {
         vscode.window.showInformationMessage('Playing test sound!');
         playSound(mp3Path);
     });

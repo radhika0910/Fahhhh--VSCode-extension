@@ -1,8 +1,9 @@
 {
-    "name": "fahhhh",
-    "displayName": "Fahhhh!!!",
-    "description": "Plays Fahhh - QuickSounds.com.mp3 when there is an error in the code",
-    "version": "1.0.0",
+    "name": "fahhhhify",
+    "displayName": "Fahhhhify!!",
+    "description": "Stress-Driven Development at its finest! Instantly plays the iconic 'Fahhh!' sound effect the moment you make a syntax error, mathematically proven to improve your coding accuracy.",
+    "version": "1.0.1",
+    "icon": "logo.png",
     "publisher": "RadhikaBhoyar",
     "repository": {
         "type": "git",
@@ -21,8 +22,8 @@
     "contributes": {
         "commands": [
             {
-                "command": "fahh-error-sound.testSound",
-                "title": "Test Fahh Error Sound"
+                "command": "fahhhhify.testSound",
+                "title": "Test Fahhhhify Sound"
             }
         ]
     },
