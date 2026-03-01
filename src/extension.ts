@@ -6,7 +6,7 @@ let lastErrorCount = 0;
 let lastPlayedTime = 0;
 
 export function activate(context: vscode.ExtensionContext) {
-    console.log('fahh-error-sound is now active!');
+    console.log('Fahhhhify is now active!');
 
     const mp3Path = path.join(context.extensionPath, 'Fahhh - QuickSounds.com.mp3');
 
