@@ -39,6 +39,5 @@
         "typescript": "^5.9.3"
     },
     "dependencies": {
-        "sound-play": "^1.1.0"
     }
 }
